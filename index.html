@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>CSB Opportunities (2025–2026)</title>
+  <style>
+    body { font-family: system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif; margin: 24px; }
+    h1 { margin-bottom: 8px; }
+    .tabs button {
+      margin: 4px 8px 16px 0; padding: 8px 12px; border: 1px solid #ddd; background: #f7f7f7; cursor: pointer;
+      border-radius: 8px;
+    }
+    .tabs button.active { background: #e5f1ff; border-color: #acd1ff; }
+    table { width: 100%; border-collapse: collapse; margin-top: 12px; }
+    th, td { border: 1px solid #eee; padding: 8px; text-align: left; vertical-align: top; }
+    th { background: #fafafa; }
+    .footer { margin-top: 24px; color: #666; font-size: 0.9em; }
+    a { color: #0b66ff; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <h1>CSB Opportunities (2025–2026)</h1>
+  <p>Filter by season and click a program name to learn more.</p>
+  <div class="tabs">
+    <button data-season="ALL" class="active">All</button>
+    <button data-season="FALL">Fall</button>
+    <button data-season="WINTER">Winter</button>
+    <button data-season="SPRING">Spring</button>
+    <button data-season="SUMMER">Summer</button>
+  </div>
+  <div id="table"></div>
+  <div class="footer">Generated on 2025-08-16 06:21:30Z.</div>
+  <script>
+    const DATA = [{"SEASON": "FALL", "APPLICATION OPEN": "Sep 2025", "DESCRIPTION": "Tech/entrepreneurship immersion in CA.", "PROGRAM": "LehighSiliconValley (LSV)", "DATE": "Jan 5-10, 2026", "LINK": "https://entrepreneurship.lehigh.edu/service/lehighsiliconvalley"}, {"SEASON": "FALL", "APPLICATION OPEN": "Sep 2025", "DESCRIPTION": "10-week startup internship program.", "PROGRAM": "Startup Academy", "DATE": "Summer 2026", "LINK": "https://360.lehigh.edu/programs/startup-academy"}, {"SEASON": "FALL", "APPLICATION OPEN": "Oct 2025", "DESCRIPTION": "Work with startups/accelerators.", "PROGRAM": "Innovation Internship", "DATE": "Spring/Summer 2026", "LINK": "https://360.lehigh.edu/programs/innovation-internship"}, {"SEASON": "FALL", "APPLICATION OPEN": "Sep 2025", "DESCRIPTION": "Peer & alumni mentorship for first-years & sophomores.", "PROGRAM": "Mentor Collective (CSB)", "DATE": "Ongoing", "LINK": "https://360.lehigh.edu/programs/mentor-collective"}, {"SEASON": "FALL", "APPLICATION OPEN": "Fall 2025", "DESCRIPTION": "Industry-level interview prep for CS majors.", "PROGRAM": "CodePath Interview Prep", "DATE": "Fall Cohort", "LINK": "https://www.codepath.org/"}, {"SEASON": "FALL", "APPLICATION OPEN": "Oct 31, 2025", "DESCRIPTION": "Interdisciplinary social innovation projects.", "PROGRAM": "Global Social Impact Fellowship", "DATE": "AY 2026", "LINK": "https://gsif.lehigh.edu/"}, {"SEASON": "FALL", "APPLICATION OPEN": "Mar 2026", "DESCRIPTION": "Sustainability + leadership development.", "PROGRAM": "Eco-Rep Leadership Program", "DATE": "AY 2026\u201327", "LINK": "https://360.lehigh.edu/programs/eco-rep"}, {"SEASON": "FALL", "APPLICATION OPEN": "Fall 2025", "DESCRIPTION": "Networking + professional development.", "PROGRAM": "CSB Association (CSBA)", "DATE": "Year-round", "LINK": "https://csb.lehigh.edu/"}, {"SEASON": "FALL", "APPLICATION OPEN": "Fall 2025", "DESCRIPTION": "Career immersion treks (NYC/Philly).", "PROGRAM": "Handshake Career Treks", "DATE": "Fall/Spring 2026", "LINK": "https://lehigh.joinhandshake.com/"}, {"SEASON": "FALL", "APPLICATION OPEN": "Fall 2025", "DESCRIPTION": "Clubs like ACM, Women in Finance, Data Science Club.", "PROGRAM": "Lehigh Student Clubs", "DATE": "AY 2025\u201326", "LINK": "https://lehigh.campuslabs.com/engage/"}, {"SEASON": "WINTER", "APPLICATION OPEN": "Sep 2025", "DESCRIPTION": "Tech & entrepreneurship immersion in CA.", "PROGRAM": "LehighSiliconValley (LSV)", "DATE": "Jan 5\u201310, 2026", "LINK": "https://entrepreneurship.lehigh.edu/service/lehighsiliconvalley"}, {"SEASON": "WINTER", "APPLICATION OPEN": "Dec 2025", "DESCRIPTION": "Summit for Black & Latinx CS students.", "PROGRAM": "ColorStack Winter Summit", "DATE": "Jan 2026", "LINK": "https://www.colorstack.org/"}, {"SEASON": "WINTER", "APPLICATION OPEN": "Fall 2025", "DESCRIPTION": "Career readiness for business/tech.", "PROGRAM": "MLT Career Prep", "DATE": "Winter kickoff", "LINK": "https://mlt.org/"}, {"SEASON": "WINTER", "APPLICATION OPEN": "Fall 2025", "DESCRIPTION": "Short-term abroad business/finance programs.", "PROGRAM": "Lehigh Winter Abroad", "DATE": "Jan 2026", "LINK": "https://global.lehigh.edu/study-abroad"}, {"SEASON": "WINTER", "APPLICATION OPEN": "Sep 30, 2025", "DESCRIPTION": "Peer education & leadership on campus.", "PROGRAM": "Break the Silence Peer Educators", "DATE": "AY 2026", "LINK": "https://360.lehigh.edu/programs/break-the-silence"}, {"SEASON": "WINTER", "APPLICATION OPEN": "Sep 22, 2025", "DESCRIPTION": "Community engagement + health leadership.", "PROGRAM": "Peer Health Advisors", "DATE": "AY 2026", "LINK": "https://360.lehigh.edu/programs/peer-health-advisors"}, {"SEASON": "WINTER", "APPLICATION OPEN": "Fall 2025", "DESCRIPTION": "External recruiting/finance prep.", "PROGRAM": "Goldman Sachs Virtual Insight Days", "DATE": "Jan 2026", "LINK": "https://www.goldmansachs.com/careers/"}, {"SEASON": "WINTER", "APPLICATION OPEN": "Fall 2025", "DESCRIPTION": "Hackathon solving real problems.", "PROGRAM": "JP Morgan Code for Good", "DATE": "Winter 2026", "LINK": "https://careers.jpmorgan.com/"}, {"SEASON": "WINTER", "APPLICATION OPEN": "Rolling", "DESCRIPTION": "Student hackathons worldwide.", "PROGRAM": "MLH Hackathons", "DATE": "Winter 2026", "LINK": "https://mlh.io/"}, {"SEASON": "WINTER", "APPLICATION OPEN": "Winter 2026", "DESCRIPTION": "Leadership workshops through CCDP.", "PROGRAM": "Lehigh CCDP Workshops", "DATE": "Jan 2026", "LINK": "https://careercenter.lehigh.edu/"}, {"SEASON": "SPRING", "APPLICATION OPEN": "Mar 7, 2026", "DESCRIPTION": "Lehigh\u2019s student idea accelerator.", "PROGRAM": "The Hatchery", "DATE": "Spring 2026", "LINK": "https://360.lehigh.edu/programs/the-hatchery"}, {"SEASON": "SPRING", "APPLICATION OPEN": "Jan 31, 2026", "DESCRIPTION": "Paid summer research internship.", "PROGRAM": "Research Translation AcceLUrator", "DATE": "Summer 2026", "LINK": "https://360.lehigh.edu/programs/research-translation-accelerator"}, {"SEASON": "SPRING", "APPLICATION OPEN": "Feb 28, 2026", "DESCRIPTION": "Communication + mentoring fellowship.", "PROGRAM": "TRAC Writing Fellows", "DATE": "AY 2026\u201327", "LINK": "https://trac.web.lehigh.edu/"}, {"SEASON": "SPRING", "APPLICATION OPEN": "Feb 2026", "DESCRIPTION": "Sophomore career prep in tech/finance.", "PROGRAM": "MLT Tech Career Prep (TCP)", "DATE": "Spring\u2013Fall 2026", "LINK": "https://mlt.org/programs/tech/"}, {"SEASON": "SPRING", "APPLICATION OPEN": "Feb 21, 2026", "DESCRIPTION": "Research scholarships (esp. women).", "PROGRAM": "Clare Boothe Luce Scholars", "DATE": "Summer 2026", "LINK": "https://360.lehigh.edu/programs/clare-boothe-luce"}, {"SEASON": "SPRING", "APPLICATION OPEN": "Feb 17, 2026", "DESCRIPTION": "Career development leadership role.", "PROGRAM": "CCPD Career Fellows", "DATE": "AY 2026", "LINK": "https://360.lehigh.edu/programs/ccpd"}, {"SEASON": "SPRING", "APPLICATION OPEN": "Oct 2025", "DESCRIPTION": "Community engagement projects.", "PROGRAM": "Campus Social Impact Fellowship", "DATE": "AY 2026", "LINK": "https://360.lehigh.edu/programs/campus-social-impact-fellowship"}, {"SEASON": "SPRING", "APPLICATION OPEN": "Spring 2026", "DESCRIPTION": "External internships & diversity programs.", "PROGRAM": "Bloomberg Diversity Programs", "DATE": "Summer 2026", "LINK": "https://www.bloomberg.com/careers"}, {"SEASON": "SPRING", "APPLICATION OPEN": "Spring 2026", "DESCRIPTION": "Startup acceleration programs.", "PROGRAM": "Techstars Student Programs", "DATE": "Summer 2026", "LINK": "https://www.techstars.com/"}, {"SEASON": "SPRING", "APPLICATION OPEN": "Spring 2026", "DESCRIPTION": "Mentorship from upperclassmen/alumni.", "PROGRAM": "CSBA Mentorship Program", "DATE": "Ongoing", "LINK": "https://csb.lehigh.edu/"}, {"SEASON": "SUMMER", "APPLICATION OPEN": "TBD", "DESCRIPTION": "Study abroad experience for CSB majors.", "PROGRAM": "CSB in Barcelona", "DATE": "Summer 2026", "LINK": "https://csb.lehigh.edu/study-abroad"}, {"SEASON": "SUMMER", "APPLICATION OPEN": "Mar 31, 2026", "DESCRIPTION": "Creative inquiry interdisciplinary projects.", "PROGRAM": "Mountaintop Summer Experience", "DATE": "Summer 2026", "LINK": "https://mountaintop.lehigh.edu/"}, {"SEASON": "SUMMER", "APPLICATION OPEN": "Dec 1, 2025", "DESCRIPTION": "Fully funded global internships.", "PROGRAM": "Iacocca International Internships", "DATE": "Summer 2026", "LINK": "https://global.lehigh.edu/iacocca-internship"}, {"SEASON": "SUMMER", "APPLICATION OPEN": "Jun 13, 2026", "DESCRIPTION": "Global leadership & entrepreneurship.", "PROGRAM": "Global Village", "DATE": "Summer 2026", "LINK": "https://global.lehigh.edu/iacocca/global-village"}, {"SEASON": "SUMMER", "APPLICATION OPEN": "Spring 2026", "DESCRIPTION": "Technical & career prep program.", "PROGRAM": "CodePath Summer Accelerator", "DATE": "Summer 2026", "LINK": "https://www.codepath.org/"}, {"SEASON": "SUMMER", "APPLICATION OPEN": "Spring 2026", "DESCRIPTION": "Internship prep for URM CS students.", "PROGRAM": "ColorStack Summer Prep", "DATE": "Summer 2026", "LINK": "https://www.colorstack.org/"}, {"SEASON": "SUMMER", "APPLICATION OPEN": "Winter 2026", "DESCRIPTION": "Career prep internships in tech/business.", "PROGRAM": "MLT Career Prep Internships", "DATE": "Summer 2026", "LINK": "https://mlt.org/"}, {"SEASON": "SUMMER", "APPLICATION OPEN": "Fall/Winter 2025", "DESCRIPTION": "CS internships for underclassmen.", "PROGRAM": "Google STEP / Microsoft Explore", "DATE": "Summer 2026", "LINK": "https://buildyourfuture.withgoogle.com/"}, {"SEASON": "SUMMER", "APPLICATION OPEN": "Ongoing", "DESCRIPTION": "Student-led startup incubation.", "PROGRAM": "Lehigh Ventures Lab", "DATE": "Summer 2026", "LINK": "https://entrepreneurship.lehigh.edu/"}, {"SEASON": "SUMMER", "APPLICATION OPEN": "Spring 2026", "DESCRIPTION": "Undergraduate research funding.", "PROGRAM": "LU Summer Research Grants", "DATE": "Summer 2026", "LINK": "https://research.cc.lehigh.edu/"}];
+    const columns = ["APPLICATION OPEN", "DESCRIPTION", "PROGRAM", "DATE", "LINK"];
+    function renderTable(rows) {
+      const header = `<tr>${["SEASON", ...columns].map(h => `<th>${h}</th>`).join("")}</tr>`;
+      const body = rows.map(r => `
+        <tr>
+          <td>${r.SEASON}</td>
+          <td>${r["APPLICATION OPEN"] || ""}</td>
+          <td>${r["DESCRIPTION"] || ""}</td>
+          <td><strong><a href="${r["LINK"]}" target="_blank" rel="noopener">${r["PROGRAM"]}</a></strong></td>
+          <td>${r["DATE"] || ""}</td>
+          <td><a href="${r["LINK"]}" target="_blank" rel="noopener">${r["LINK"]}</a></td>
+        </tr>
+      `).join("");
+      document.getElementById("table").innerHTML =
+        `<table>${header}${body}</table>`;
+    }
+    function filterSeason(season) {
+      if (season === "ALL") return DATA;
+      return DATA.filter(r => r.SEASON === season);
+    }
+    renderTable(DATA);
+    document.querySelectorAll(".tabs button").forEach(btn => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll(".tabs button").forEach(b => b.classList.remove("active"));
+        btn.classList.add("active");
+        renderTable(filterSeason(btn.dataset.season));
+      });
+    });
+  </script>
+</body>
+</html>
